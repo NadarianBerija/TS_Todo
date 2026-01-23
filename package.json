@@ -7,9 +7,12 @@
   "scripts": {
     "build": "tsc -p .",
     "clean": "powershell -NoProfile -Command \"if (Test-Path dist) { Remove-Item -Recurse -Force dist}\"",
-    "dev": "npm run build -- --watch"
+    "dev": "npm run build -- --watch",
+    "test": "vitest"
   },
   "devDependencies": {
-    "typescript": "^5.9.3"
+    "jsdom": "^27.4.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
   }
 }
